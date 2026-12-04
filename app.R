@@ -1,5 +1,5 @@
 # install.packages("teal")
-library(teal)
+library(teal) 
 
 app <- teal::init(
   data = teal_data(
